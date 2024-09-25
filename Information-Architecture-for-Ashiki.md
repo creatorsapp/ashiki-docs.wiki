@@ -1,4 +1,4 @@
-## Project Goals and Stakeholders
+## 1. Project Goals and Stakeholders
 
 **Stakeholders**
 - Content Creators
@@ -11,12 +11,12 @@
 
 ---
 
-## Sitemap
+## 2. Sitemap
 
 
 ---
 
-## User Roles & Permissions
+## 3. User Roles & Permissions
 
 - **Creators**: Manage content, subscriptions, withdraw earnings.
 - **Subscribers**: Subscribe to creators, make payments, interact with content.
@@ -24,34 +24,34 @@
 
 --- 
 
-## User Flows 
+## 4. User Flows 
 
 ---
 
-## Content Inventory 
+## 5. Content Inventory 
 
 <!-- [Catalog of content types, formats and size limitations] -->
 
 --- 
 
-## Monetisation & Payment Flows
+## 6. Monetisation & Payment Flows
 
 --- 
 
-## Compliance & Legal Requirements
+## 7. Compliance & Legal Requirements
 
 <!-- [Outline the compliance needs for KYC, GDPR, content moderation and taxes] -->
 
 ---
 
-## Backend Architecture & Data Structure
+## 8. Backend Architecture & Data Structure
 
 <!-- [Database schema and backend logic] -->
 <!-- Link the page to the documentation for this and update it here! -->
 
 ---
 
-## Wireframes
+## 9. Wireframes
 
 You can access the wireframes and designs on [Figma](https://www.figma.com/design/iIHMivdRlBP8Hvl2frXxin/Ashiki?node-id=3-3&t=yYAO44KKw2fBjLhx-1)
 
