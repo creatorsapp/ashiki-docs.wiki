@@ -77,9 +77,9 @@
 
 
 
-Each of these microservices would have its own database and can be developed, deployed, and scaled independently. They would communicate with each other through well-defined APIs, typically RESTful or gRPC.
-The API Gateway would act as the single entry point for all client requests, routing them to the appropriate microservices. It would also handle cross-cutting concerns like authentication, rate limiting, and SSL termination.
-This microservice architecture allows for:
+Each of these microservices would have its own database and can be developed, deployed, and scaled independently. They would communicate with each other through well-defined APIs(gRPC).
+The API Gateway would act as the single entry point for all client requests, routing them to the appropriate microservices. It will also handle cross-cutting concerns like authentication, rate limiting, and SSL termination.
+This microservice architecture will allow for:
 
 * Independent scaling of services based on load
 * Easier maintenance and updates of individual components
