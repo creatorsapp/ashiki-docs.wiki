@@ -85,3 +85,4 @@ This microservice architecture allows for:
 * Easier maintenance and updates of individual components
 * Flexibility in choosing technologies for each service
 * Improved fault isolation
+
